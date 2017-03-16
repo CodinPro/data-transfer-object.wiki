@@ -1,4 +1,4 @@
-**[Installing CodinPro/data-transfer-object](/CodinPro/data-transfer-object/wiki/Install)**
+**[Install](/CodinPro/data-transfer-object/wiki/Install)**
 
 **[Usage](/CodinPro/data-transfer-object/wiki/Usage)**
   * [Without providing data (uses default values from your DTO)](/CodinPro/data-transfer-object/wiki/Usage#without-providing-data-uses-default-values-from-your-dto) 
