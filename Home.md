@@ -7,4 +7,4 @@
   * [Unset value](/CodinPro/data-transfer-object/wiki/Usage#unset-value)
   * [Nested getter](/CodinPro/data-transfer-object/wiki/Usage#nested-getter)
   * [Serializer](/CodinPro/data-transfer-object/wiki/Usage#serializer)
-* **[How to contribute?](/CodinPro/data-transfer-object/wiki/Contributing)**
+* **[How to contribute?](/CodinPro/data-transfer-object/wiki/Contribution)**
