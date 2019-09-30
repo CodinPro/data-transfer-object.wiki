@@ -1,11 +1,16 @@
 All you need for your custom DTO is extending from 
 CodinPro\DataTransferObject\DTO class and
-defining fields as `protected`. That's it!
+defining fields as `protected` (phpdoc @property if you want autocomplete in your IDE). That's it!
 ```php
 <?php
 
 namespace CodinPro\DataTransferObject;
 
+/**
+* @property bool|mixed $foo
+* @property string|mixed $bar
+* @property array|mixed $extra
+*/
 class ExampleDTO extends DTO
 {
     protected $foo = true;
